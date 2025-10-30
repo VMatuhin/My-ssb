@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="73bf46dc-12fe-4cc4-8a47-28cf04794557">
+  <producedTypes>
+    <selectionType typeId="8a31d0db-bcbd-466c-bcd6-6ab075b4fcef" valueTypeId="636bff2d-fd6a-4652-81b3-71d87c75b13d"/>
+    <listType typeId="1bc78483-c2d9-4442-a1ae-6471beb0eed5" valueTypeId="73b4c6d7-3ec8-45a8-848c-8de0958c7e35"/>
+    <managerType typeId="7a7016cd-ae25-446e-9b0d-64b284235dd1" valueTypeId="ea38e140-b814-45ec-b7e4-cf81b584bf9e"/>
+    <recordSetType typeId="1dae942a-87c2-4ecc-a88f-e2cf210492c2" valueTypeId="c8c25908-f6a9-4b17-b727-a3a3bbcace73"/>
+    <recordKeyType typeId="4f5f6b87-5e9d-4764-9555-ac097b089d1d" valueTypeId="315858ce-00b9-46ce-b91e-8db2d174d294"/>
+    <recordType typeId="2f527655-18c1-4838-81c9-d5e462e58a22" valueTypeId="5d053a40-4e8c-4242-acea-0ce005471891"/>
+    <recordManagerType typeId="9ee7bb54-299d-4181-aa5b-1cf2900b20fc" valueTypeId="99aff7c4-ecfa-4e1a-a620-5582e4a599b3"/>
+  </producedTypes>
+  <name>п17_Настройки</name>
+  <synonym>
+    <key>ru</key>
+    <value>П17 настройки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <attributes uuid="52e0203e-0074-4f3c-a29e-4f61307b691f">
+    <name>Настройка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="874c20dd-eed5-46e0-8f58-c9552df1cb6e">
+    <name>ИмяНастройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя настройки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

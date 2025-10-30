@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5d6f462f-ca29-486c-9593-233fa455701b">
+  <producedTypes>
+    <objectType typeId="e1d75b9b-05cd-4abb-9d1c-b29839e0d4b5" valueTypeId="b0d406d6-f775-47a5-bc67-51cacdc2cbcb"/>
+    <managerType typeId="4075c83a-4d22-4ab6-80b9-e5110d69536c" valueTypeId="0763eb97-4a69-47f2-8688-71452606e017"/>
+  </producedTypes>
+  <name>п17_НастройкиШаблон</name>
+  <synonym>
+    <key>ru</key>
+    <value>П17 настройки шаблон</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:DataProcessor>

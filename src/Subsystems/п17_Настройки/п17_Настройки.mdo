@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9873c8c2-4428-426c-8743-5be5464ca2f0">
+  <name>п17_Настройки</name>
+  <synonym>
+    <key>ru</key>
+    <value>П17 настройки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.п17_Настройки</content>
+  <content>CommonModule.п17_НастройкиПовтИсп</content>
+  <content>DataProcessor.п17_НастройкиШаблон</content>
+  <content>InformationRegister.п17_Настройки</content>
+</mdclass:Subsystem>

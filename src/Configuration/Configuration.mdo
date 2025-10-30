@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="52254f26-68bc-4b7c-b3a7-413ba55463a3">
+  <name>п17_БСП</name>
+  <synonym>
+    <key>ru</key>
+    <value>П17 БСП</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="195d83fe-37c8-4478-b763-c820e6c55823"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="16a14ee5-b15e-4cee-9f24-edefdccd25b3"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="7892c420-1fd0-4d52-8ee6-312e2f4f5d2c"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="ec54595d-be4c-49b7-8754-b80fefaa1ba8"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="4ec99313-2c1d-46aa-8f2b-03458ae222c5"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="ce0b02a9-0ed3-4a5d-b1e1-c812f18dd950"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="89b9c70c-9199-407e-b5c6-3b4c8b62c8eb"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.25</compatibilityMode>
+  <languages uuid="aa28a59f-37c7-4c2c-9cd9-f19b5958e02b">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.п17_Настройки</subsystems>
+  <commonModules>CommonModule.п17_Настройки</commonModules>
+  <commonModules>CommonModule.п17_НастройкиПовтИсп</commonModules>
+  <dataProcessors>DataProcessor.п17_НастройкиШаблон</dataProcessors>
+  <informationRegisters>InformationRegister.п17_Настройки</informationRegisters>
+</mdclass:Configuration>

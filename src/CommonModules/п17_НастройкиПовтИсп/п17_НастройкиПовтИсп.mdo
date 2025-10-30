@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4fdb4758-3bc0-47a9-8ff4-93dbf8bbe305">
+  <name>п17_НастройкиПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>П17 настройки повт исп</value>
+  </synonym>
+  <server>true</server>
+  <returnValuesReuse>DuringRequest</returnValuesReuse>
+</mdclass:CommonModule>
